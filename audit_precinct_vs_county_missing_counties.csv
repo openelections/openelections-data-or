@@ -1,0 +1,6 @@
+election_date,election_type,precinct_source,counties_missing
+20060516,primary,2006/counties/ (27 county files),clackamas;grant;jackson;josephine;lake;morrow;tillamook;union;wallowa
+20061107,general,2006/counties/ (29 county files),grant;jackson;josephine;lake;tillamook;union;wallowa
+20080520,primary,2008/counties/ (35 county files),tillamook
+20120131,special general,2012/20120131__or__special__general__clatsop__house__1__precinct.csv,columbia;multnomah;washington;yamhill
+20120131,special general,2012/20120131__or__special__general__washington__house__1__precinct.csv,clatsop;columbia;multnomah;yamhill
